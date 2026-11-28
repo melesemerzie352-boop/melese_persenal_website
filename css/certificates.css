@@ -1,0 +1,88 @@
+
+/* ==========================================
+   1. CERTIFICATE LIST
+========================================== */
+
+.certificate-list {
+    display: grid;
+    gap: 18px;
+
+    margin: 10px 0 30px;
+}
+
+
+/* ==========================================
+   2. INDIVIDUAL CERTIFICATE CARD
+========================================== */
+
+.certificate-card {
+    display: grid;
+
+    grid-template-columns: 65px 1fr;
+
+    gap: 20px;
+    padding: 25px;
+
+    border: 1px solid lightgray;
+    background-color: white;
+
+    border-radius: 18px;
+}
+
+
+/* ==========================================
+   3. CERTIFICATE ICON
+========================================== */
+
+.certificate-icon {
+    display: grid;
+    place-items: center;
+
+    width: 58px;
+    height: 58px;
+
+    border-radius: 15px;
+
+    background-color: lemonchiffon;
+    font-size: 25px;
+}
+
+
+/* ==========================================
+   4. CERTIFICATE TITLE
+========================================== */
+
+.certificate-card h2 {
+    font-size: 22px;
+}
+
+
+/* ==========================================
+   5. IMPORTANT NOTICE
+========================================== */
+
+.notice {
+    padding: 16px 18px;
+
+    border-left: 4px solid goldenrod;
+    border-radius: 8px;
+
+    background-color: lightyellow;
+    color: darkslategray;
+
+    font-size: 13px;
+    margin: 25px 0 55px;
+}
+
+
+/* ==========================================
+   6. RESPONSIVE CERTIFICATE PAGE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .certificate-card {
+        grid-template-columns: 1fr;
+    }
+
+}

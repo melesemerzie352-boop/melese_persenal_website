@@ -1,0 +1,90 @@
+
+/* ==========================================
+   1. ACHIEVEMENT CARDS
+========================================== */
+
+.three-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+
+/* ==========================================
+   2. INDIVIDUAL ACHIEVEMENT CARD
+========================================== */
+
+.card {
+    background-color: white;
+
+    border: 1px solid lightgray;
+    border-radius: 18px;
+
+    padding: 25px;
+}
+
+
+/* ==========================================
+   3. ACHIEVEMENT ICON
+========================================== */
+
+.card-icon {
+    display: inline-grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    background-color: lightcyan;
+    color: teal;
+
+    border-radius: 12px;
+    font-size: 21px;
+
+    margin-bottom: 17px;
+}
+
+
+/* ==========================================
+   4. ACHIEVEMENT CARD TEXT
+========================================== */
+
+.card h2 {
+    color: darkslategray;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: slategray;
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   5. DEVELOPMENT GOALS
+========================================== */
+
+.check-list {
+    padding-left: 20px;
+    color: slategray;
+}
+
+.check-list li {
+    padding: 5px 0;
+}
+
+
+/* ==========================================
+   6. RESPONSIVE ACHIEVEMENTS PAGE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .three-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

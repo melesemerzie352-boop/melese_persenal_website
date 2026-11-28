@@ -1,0 +1,102 @@
+
+/* ==========================================
+   1. HERO SECTION
+========================================== */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: center;
+    gap: 70px;
+    padding: 90px 0 76px;
+}
+
+
+/* ==========================================
+   2. HERO PERSONAL INFORMATION
+========================================== */
+
+.hero-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+
+    font-size: 12px;
+    color: slategray;
+}
+
+
+/* ==========================================
+   3. PORTRAIT CARD
+========================================== */
+
+.portrait-card {
+    background-color: white;
+    padding: 18px;
+
+    border: 1px solid lightgray;
+    border-radius: 24px;
+
+    box-shadow: 0 10px 25px lightgray;
+    transform: rotate(2deg);
+}
+
+
+/* ==========================================
+   4. PORTRAIT PLACEHOLDER
+========================================== */
+
+.portrait-placeholder {
+    min-height: 290px;
+
+    border-radius: 16px;
+
+    display: grid;
+    place-items: center;
+
+    color: white;
+    font-size: 70px;
+    font-weight: 800;
+    letter-spacing: -5px;
+
+    background: linear-gradient(
+        145deg,
+        teal,
+        darkslategray
+    );
+}
+
+
+/* ==========================================
+   5. PORTRAIT CAPTION
+========================================== */
+
+.portrait-caption {
+    text-align: center;
+    font-size: 12px;
+    margin: 14px 0 0;
+}
+
+
+/* ==========================================
+   6. RESPONSIVE HOME PAGE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 45px 0;
+    }
+
+    .portrait-card {
+        max-width: 330px;
+        margin: auto;
+    }
+
+    .portrait-placeholder {
+        min-height: 230px;
+    }
+
+}

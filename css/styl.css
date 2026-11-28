@@ -1,0 +1,490 @@
+
+/* ==========================================
+   1. UNIVERSAL SELECTOR
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   2. HTML AND BODY
+========================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkslategray;
+    background-color: aliceblue;
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   3. LINKS AND FORM ELEMENTS
+========================================== */
+
+a {
+    color: teal;
+    text-decoration: none;
+}
+
+a:hover {
+    color: darkslategray;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+
+/* ==========================================
+   4. MAIN CONTAINER
+========================================== */
+
+.container {
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+    min-height: 68vh;
+}
+
+
+/* ==========================================
+   5. HEADER
+========================================== */
+
+.site-header {
+    background-color: white;
+    border-bottom: 1px solid lightgray;
+
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.nav-wrap {
+    width: min(1200px, calc(100% - 40px));
+    margin: auto;
+    min-height: 76px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+
+/* ==========================================
+   6. LOGO AND BRAND
+========================================== */
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: darkslategray;
+    font-size: 17px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.brand b {
+    color: teal;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    border-radius: 12px;
+    color: white;
+    background-color: teal;
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+
+/* ==========================================
+   7. NAVIGATION MENU
+========================================== */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.main-nav a {
+    padding: 8px 10px;
+
+    color: slategray;
+    font-size: 12px;
+    font-weight: bold;
+
+    border-radius: 8px;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    background-color: lightcyan;
+    color: darkslategray;
+}
+
+
+/* ==========================================
+   8. MENU BUTTON
+========================================== */
+
+.togg,  .menu-toggle {
+    display: none;
+
+    border: 1px solid lightgray;
+    background-color: white;
+
+    border-radius: 9px;
+    padding: 7px 12px;
+
+    color: darkslategray;
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   9. SKIP LINK
+========================================== */
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 8px;
+
+    background-color: white;
+    padding: 8px;
+    z-index: 30;
+}
+
+.skip-link:focus {
+    left: 8px;
+}
+
+
+/* ==========================================
+   10. COMMON HEADINGS AND PARAGRAPHS
+========================================== */
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+h2 {
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 18px;
+    margin-bottom: 9px;
+}
+
+p {
+    color: slategray;
+}
+
+.accent {
+    color: teal;
+}
+
+.eyebrow {
+    color: teal;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.lead {
+    font-size: 18px;
+    max-width: 670px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   11. BUTTONS
+========================================== */
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 9px;
+
+    padding: 12px 20px;
+
+    background-color: teal;
+    color: white;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: darkslategray;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: teal;
+    border: 1px solid lightblue;
+}
+
+.btn-light {
+    background-color: white;
+    color: darkslategray;
+}
+
+
+/* ==========================================
+   12. COMMON SECTIONS AND CARDS
+========================================== */
+
+.section {
+    padding: 55px 0;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.three-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card,
+.project-card,
+.info-card,
+.contact-form {
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 18px;
+    padding: 25px;
+
+    box-shadow: 0 8px 28px lightgray;
+}
+
+.card p,
+.project-card p {
+    font-size: 14px;
+}
+
+.card-icon {
+    display: inline-grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    background-color: lightcyan;
+    color: teal;
+
+    border-radius: 12px;
+    font-size: 21px;
+    margin-bottom: 17px;
+}
+
+.text-link {
+    font-size: 13px;
+    font-weight: 800;
+}
+
+
+/* ==========================================
+   13. PAGE INTRODUCTION
+========================================== */
+
+.page-intro {
+    padding: 72px 0 35px;
+}
+
+.page-intro h1 {
+    font-size: clamp(40px, 5vw, 56px);
+}
+
+.page-intro .lead {
+    max-width: 700px;
+}
+
+
+/* ==========================================
+   14. MUTED SECTION
+========================================== */
+
+.muted-section {
+    background-color: whitesmoke;
+    padding: 45px;
+    border-radius: 22px;
+    margin: 20px 0 70px;
+}
+
+
+/* ==========================================
+   15. CALL TO ACTION
+========================================== */
+
+.cta-band {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+
+    background-color: darkslategray;
+    color: white;
+
+    border-radius: 22px;
+    padding: 35px 40px;
+    margin: 45px 0 70px;
+}
+
+.cta-band h2,
+.cta-band p {
+    color: white;
+    margin-bottom: 0;
+}
+
+.cta-band .eyebrow {
+    color: lightblue;
+}
+
+
+/* ==========================================
+   16. FOOTER
+========================================== */
+
+.site-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    padding: 28px max(20px, calc((100% - 1120px) / 2));
+
+    background-color: darkslategray;
+    color: white;
+}
+
+.site-footer p {
+    color: lightgray;
+    font-size: 11px;
+    margin: 7px 0 0;
+}
+
+.footer-brand {
+    color: white;
+}
+
+.footer-brand b {
+    color: lightblue;
+}
+
+.footer-brand .brand-mark {
+    background-color: teal;
+}
+
+
+/* ==========================================
+   17. RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 980px) {
+
+    .nav-wrap {
+        flex-wrap: wrap;
+        padding: 14px 0;
+    }
+
+    .togg,
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        width: 100%;
+        justify-content: flex-start;
+        padding: 8px 0;
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .container {
+        width: min(100% - 30px, 540px);
+    }
+
+    .three-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-intro {
+        padding-top: 48px;
+    }
+
+    .muted-section {
+        padding: 25px 18px;
+    }
+
+    .cta-band {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 28px 22px;
+    }
+
+    .site-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

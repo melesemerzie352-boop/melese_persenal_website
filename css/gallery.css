@@ -1,0 +1,50 @@
+
+/* ==========================================
+   1. GALLERY GRID
+========================================== */
+
+.gallery-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+    padding-bottom: 75px;
+}
+
+
+/* ==========================================
+   2. GALLERY CARDS
+========================================== */
+
+.gallery-grid .card {
+    align-self: start;
+}
+
+
+/* ==========================================
+   3. GALLERY IMAGES
+========================================== */
+
+.gallery-grid img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+
+/* ==========================================
+   4. RESPONSIVE GALLERY
+========================================== */
+
+@media (max-width: 700px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

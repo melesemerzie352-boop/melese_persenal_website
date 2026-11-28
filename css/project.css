@@ -1,0 +1,73 @@
+
+/* ==========================================
+   1. PROJECT GRID
+========================================== */
+
+.project-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+    padding-bottom: 75px;
+}
+
+
+/* ==========================================
+   2. INDIVIDUAL PROJECT CARD
+========================================== */
+
+.project-card {
+    padding: 30px;
+}
+
+
+/* ==========================================
+   3. PROJECT NUMBER
+========================================== */
+
+.project-number {
+    color: lightblue;
+
+    font-size: 42px;
+    font-weight: 800;
+
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+
+/* ==========================================
+   4. PROJECT TECHNOLOGY TAGS
+========================================== */
+
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.tag-cloud span {
+    padding: 7px 12px;
+
+    border-radius: 30px;
+
+    background-color: lightcyan;
+    color: darkslategray;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   5. RESPONSIVE PROJECT PAGE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,112 @@
+
+/* ==========================================
+   1. SKILL LIST
+========================================== */
+
+.skill-list {
+    max-width: 780px;
+}
+
+
+/* ==========================================
+   2. INDIVIDUAL SKILL
+========================================== */
+
+.skill {
+    margin: 22px 0;
+}
+
+
+/* ==========================================
+   3. SKILL NAME AND PERCENTAGE
+========================================== */
+
+.skill-label {
+    display: flex;
+    justify-content: space-between;
+
+    gap: 20px;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.skill-label span {
+    color: slategray;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   4. PROGRESS BAR BACKGROUND
+========================================== */
+
+.skill-track {
+    height: 9px;
+
+    border-radius: 20px;
+    background-color: lightgray;
+
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   5. PROGRESS BAR FILL
+========================================== */
+
+.skill-track span {
+    display: block;
+
+    height: 100%;
+    border-radius: inherit;
+
+    background-color: teal;
+}
+
+
+/* ==========================================
+   6. TECHNOLOGY TAGS
+========================================== */
+
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.tag-cloud span {
+    padding: 7px 12px;
+
+    border-radius: 30px;
+
+    background-color: lightcyan;
+    color: darkslategray;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* Compact tags */
+.tag-cloud.compact {
+    margin: 18px 0;
+}
+
+.tag-cloud.compact span {
+    font-size: 11px;
+}
+
+
+/* ==========================================
+   7. RESPONSIVE SKILLS PAGE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .skill-label {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0;
+    }
+
+}
